@@ -1,0 +1,802 @@
+[
+  {
+    "id": 1,
+    "file": "/assets/gallery/twice-study-001.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 2,
+    "file": "/assets/gallery/twice-study-002.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 3,
+    "file": "/assets/gallery/twice-study-003.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 4,
+    "file": "/assets/gallery/twice-study-004.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 5,
+    "file": "/assets/gallery/twice-study-005.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 6,
+    "file": "/assets/gallery/twice-study-006.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 7,
+    "file": "/assets/gallery/twice-study-007.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 8,
+    "file": "/assets/gallery/twice-study-008.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 9,
+    "file": "/assets/gallery/twice-study-009.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 10,
+    "file": "/assets/gallery/twice-study-010.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 11,
+    "file": "/assets/gallery/twice-study-011.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 12,
+    "file": "/assets/gallery/twice-study-012.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 13,
+    "file": "/assets/gallery/twice-study-013.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 14,
+    "file": "/assets/gallery/twice-study-014.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 15,
+    "file": "/assets/gallery/twice-study-015.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 16,
+    "file": "/assets/gallery/twice-study-016.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 17,
+    "file": "/assets/gallery/twice-study-017.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 18,
+    "file": "/assets/gallery/twice-study-018.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 19,
+    "file": "/assets/gallery/twice-study-019.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 20,
+    "file": "/assets/gallery/twice-study-020.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 21,
+    "file": "/assets/gallery/twice-study-021.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 22,
+    "file": "/assets/gallery/twice-study-022.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 23,
+    "file": "/assets/gallery/twice-study-023.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 24,
+    "file": "/assets/gallery/twice-study-024.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 25,
+    "file": "/assets/gallery/twice-study-025.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 26,
+    "file": "/assets/gallery/twice-study-026.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 27,
+    "file": "/assets/gallery/twice-study-027.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 28,
+    "file": "/assets/gallery/twice-study-028.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 29,
+    "file": "/assets/gallery/twice-study-029.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 30,
+    "file": "/assets/gallery/twice-study-030.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 31,
+    "file": "/assets/gallery/twice-study-031.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 32,
+    "file": "/assets/gallery/twice-study-032.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 33,
+    "file": "/assets/gallery/twice-study-033.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 34,
+    "file": "/assets/gallery/twice-study-034.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 35,
+    "file": "/assets/gallery/twice-study-035.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 36,
+    "file": "/assets/gallery/twice-study-036.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 37,
+    "file": "/assets/gallery/twice-study-037.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 38,
+    "file": "/assets/gallery/twice-study-038.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 39,
+    "file": "/assets/gallery/twice-study-039.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 40,
+    "file": "/assets/gallery/twice-study-040.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 41,
+    "file": "/assets/gallery/twice-study-041.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 42,
+    "file": "/assets/gallery/twice-study-042.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 43,
+    "file": "/assets/gallery/twice-study-043.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 44,
+    "file": "/assets/gallery/twice-study-044.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 45,
+    "file": "/assets/gallery/twice-study-045.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 46,
+    "file": "/assets/gallery/twice-study-046.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 47,
+    "file": "/assets/gallery/twice-study-047.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 48,
+    "file": "/assets/gallery/twice-study-048.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 49,
+    "file": "/assets/gallery/twice-study-049.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 50,
+    "file": "/assets/gallery/twice-study-050.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 51,
+    "file": "/assets/gallery/twice-study-051.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 52,
+    "file": "/assets/gallery/twice-study-052.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 53,
+    "file": "/assets/gallery/twice-study-053.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 54,
+    "file": "/assets/gallery/twice-study-054.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 55,
+    "file": "/assets/gallery/twice-study-055.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 56,
+    "file": "/assets/gallery/twice-study-056.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 57,
+    "file": "/assets/gallery/twice-study-057.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 58,
+    "file": "/assets/gallery/twice-study-058.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 59,
+    "file": "/assets/gallery/twice-study-059.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 60,
+    "file": "/assets/gallery/twice-study-060.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 61,
+    "file": "/assets/gallery/twice-study-061.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 62,
+    "file": "/assets/gallery/twice-study-062.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 63,
+    "file": "/assets/gallery/twice-study-063.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 64,
+    "file": "/assets/gallery/twice-study-064.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 65,
+    "file": "/assets/gallery/twice-study-065.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 66,
+    "file": "/assets/gallery/twice-study-066.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 67,
+    "file": "/assets/gallery/twice-study-067.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 68,
+    "file": "/assets/gallery/twice-study-068.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 69,
+    "file": "/assets/gallery/twice-study-069.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 70,
+    "file": "/assets/gallery/twice-study-070.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 71,
+    "file": "/assets/gallery/twice-study-071.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 72,
+    "file": "/assets/gallery/twice-study-072.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 73,
+    "file": "/assets/gallery/twice-study-073.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 74,
+    "file": "/assets/gallery/twice-study-074.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 75,
+    "file": "/assets/gallery/twice-study-075.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 76,
+    "file": "/assets/gallery/twice-study-076.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 77,
+    "file": "/assets/gallery/twice-study-077.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 78,
+    "file": "/assets/gallery/twice-study-078.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 79,
+    "file": "/assets/gallery/twice-study-079.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 80,
+    "file": "/assets/gallery/twice-study-080.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 81,
+    "file": "/assets/gallery/twice-study-081.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 82,
+    "file": "/assets/gallery/twice-study-082.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 83,
+    "file": "/assets/gallery/twice-study-083.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 84,
+    "file": "/assets/gallery/twice-study-084.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 85,
+    "file": "/assets/gallery/twice-study-085.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 86,
+    "file": "/assets/gallery/twice-study-086.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 87,
+    "file": "/assets/gallery/twice-study-087.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 88,
+    "file": "/assets/gallery/twice-study-088.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 89,
+    "file": "/assets/gallery/twice-study-089.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 90,
+    "file": "/assets/gallery/twice-study-090.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 91,
+    "file": "/assets/gallery/twice-study-091.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 92,
+    "file": "/assets/gallery/twice-study-092.svg",
+    "member": "Jeongyeon",
+    "role": "quiet structure",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 93,
+    "file": "/assets/gallery/twice-study-093.svg",
+    "member": "Momo",
+    "role": "kinetic precision",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 94,
+    "file": "/assets/gallery/twice-study-094.svg",
+    "member": "Sana",
+    "role": "soft sparkle",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 95,
+    "file": "/assets/gallery/twice-study-095.svg",
+    "member": "Jihyo",
+    "role": "center gravity",
+    "category": "typography-study",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 96,
+    "file": "/assets/gallery/twice-study-096.svg",
+    "member": "Mina",
+    "role": "glass poise",
+    "category": "interaction-texture",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 97,
+    "file": "/assets/gallery/twice-study-097.svg",
+    "member": "Dahyun",
+    "role": "clean wit",
+    "category": "member-profile",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 98,
+    "file": "/assets/gallery/twice-study-098.svg",
+    "member": "Chaeyoung",
+    "role": "editorial edge",
+    "category": "stage-frame",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 99,
+    "file": "/assets/gallery/twice-study-099.svg",
+    "member": "Tzuyu",
+    "role": "calm horizon",
+    "category": "visual-poster",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  },
+  {
+    "id": 100,
+    "file": "/assets/gallery/twice-study-100.svg",
+    "member": "Nayeon",
+    "role": "opening brightness",
+    "category": "cinema-still",
+    "rights": "Original generated visual study for this project; no watermark removal."
+  }
+]
