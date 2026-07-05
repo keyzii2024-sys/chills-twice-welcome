@@ -43,7 +43,7 @@ const textEffects = [
 
 const gallery = Array.from({ length: 100 }, (_, index) => ({
   id: index + 1,
-  src: `/assets/gallery/twice-study-${String(index + 1).padStart(3, '0')}.svg`,
+  src: `assets/gallery/twice-study-${String(index + 1).padStart(3, '0')}.svg`,
   member: members[index % members.length].name,
   category: ['Profile', 'Stage', 'Poster', 'Cinema', 'Type', 'Texture'][index % 6]
 }));
@@ -147,7 +147,7 @@ function App() {
       </nav>
 
       <section className="hero" id="top">
-        <video className="hero-video" src="/assets/video/hero-dreamfield.mp4" autoPlay muted loop playsInline />
+        <video className="hero-video" src="assets/video/hero-dreamfield.mp4" autoPlay muted loop playsInline />
         <div className="hero-film" />
         <div className="hero-inner">
           <div className="eyebrow">
